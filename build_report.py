@@ -188,7 +188,7 @@ story += [P("5　分析、局限与结论", "H1CN"),
           P("[1] Redmon J, Divvala S, Girshick R, Farhadi A. You Only Look Once: Unified, Real-Time Object Detection. Proceedings of CVPR, 2016. https://arxiv.org/abs/1506.02640", "SmallCN"),
           P("[2] Lin T-Y, Maire M, Belongie S, et al. Microsoft COCO: Common Objects in Context. ECCV, 2014. https://arxiv.org/abs/1405.0312", "SmallCN"),
           P("[3] COCO Consortium. Detection Evaluation. https://cocodataset.org/#detection-eval", "SmallCN"),
-          Spacer(1,4), P(f"复现材料：detector_experiment.py、results/metrics.json、results/examples/。代码仓库：{REPO_URL}", "SmallCN")]
+          Spacer(1,4), P("复现材料：detector_experiment.py、results/metrics.json、results/examples/。GitHub 仓库链接见报告首页。", "SmallCN")]
 
 doc=SimpleDocTemplate(str(OUT),pagesize=A4,rightMargin=20*mm,leftMargin=20*mm,topMargin=21*mm,bottomMargin=20*mm,title="面向受控场景的单目标神经网络边界框回归实验",author="深度学习课程设计")
 doc.build(story,onFirstPage=header_footer,onLaterPages=header_footer)
