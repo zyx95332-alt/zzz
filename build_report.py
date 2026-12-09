@@ -54,17 +54,9 @@ def P(text, style="BodyCN"):
 
 def header_footer(canvas, doc):
     canvas.saveState()
-    w, h = A4
-    if doc.page > 1:
-        canvas.setStrokeColor(colors.HexColor("#D9E2EB")); canvas.setLineWidth(.5)
-        canvas.line(20*mm, h-15*mm, w-20*mm, h-15*mm)
-        canvas.setFont("CJK", 8); canvas.setFillColor(MUTED)
-        canvas.drawString(20*mm, h-11.5*mm, "深度学习课程设计 | 目标检测小型实验")
-    canvas.setStrokeColor(colors.HexColor("#D9E2EB")); canvas.setLineWidth(.5)
-    canvas.line(20*mm, 14*mm, w-20*mm, 14*mm)
+    w, _ = A4
     canvas.setFont("CJK", 8); canvas.setFillColor(MUTED)
-    canvas.drawString(20*mm, 9*mm, "受控合成数据实验 · 结果可由配套代码复现")
-    canvas.drawRightString(w-20*mm, 9*mm, f"{doc.page}")
+    canvas.drawCentredString(w/2, 9*mm, f"{doc.page}")
     canvas.restoreState()
 
 def table(data, widths, header=True, font=8.5):
